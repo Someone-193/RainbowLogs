@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RainbowLogs", "RainbowLogs\RainbowLogs.csproj", "{F425E665-AACE-4177-B170-8FA23873C23D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F425E665-AACE-4177-B170-8FA23873C23D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F425E665-AACE-4177-B170-8FA23873C23D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F425E665-AACE-4177-B170-8FA23873C23D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F425E665-AACE-4177-B170-8FA23873C23D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
